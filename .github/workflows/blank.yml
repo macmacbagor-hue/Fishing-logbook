@@ -25,7 +25,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          unzip -q Fishing_Logbook_GitHub_Project_Areas_Updated.zip -d project
+          unzip -q Fishing_Logbook_Premium_Source_v1.2.zip -d project
           find project -name settings.gradle
 
       - name: Build Debug APK
