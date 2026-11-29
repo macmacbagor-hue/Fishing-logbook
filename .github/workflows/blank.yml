@@ -44,5 +44,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: Fishing-Logbook-GitHub-Project-Areas-Updated-APK
+          name: Fishing-Logbook-Premium-Source-V1.2-APK
           path: project/**/app/build/outputs/apk/debug/*.apk
